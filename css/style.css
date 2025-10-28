@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  text-transform: uppercase;
+}
+
+body {
+  color: #333;
+  background: #f9f9f9;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #2e7be0;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: fixed;
+  width: 100%;
+  height: 100px;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-link {
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 80px;
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== HERO ===== */
+.home {
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('https://images.unsplash.com/photo-1523952578875-bf3f9c00f0f1?auto=format&fit=crop&w=1400&q=80')
+    center/cover;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding-top: 60px;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.home p {
+  font-size: 1.2rem;
+}
+
+/* ===== SOBRE ===== */
+.sobre {
+  padding: 60px 20px;
+  background: #f4f4f4;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.sobre h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.sobre p {
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ===== CARROSSEL ===== */
+.clientes {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.carousel {
+  overflow: hidden;
+  width: 80%;
+  margin: 30px auto;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 25s linear infinite;
+}
+
+.cliente-item {
+  text-align: center;
+}
+
+.cliente-item img {
+  height: 80px;
+  opacity: 0.85;
+  transition: 0.3s;
+}
+
+.cliente-item p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.cliente-item img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ===== SERVIÇOS ===== */
+.servicos {
+  padding: 60px 20px;
+  background: #f0f4f8;
+  text-align: center;
+}
+
+.servicos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.servico-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.servico-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== CONTATO ===== */
+.contato {
+  padding: 60px 20px;
+  background: #fff;
+  text-align: center;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #2e7be0;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
